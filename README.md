@@ -80,9 +80,6 @@ aws-linux-server-administration/
 │
 ├── README.md
 │
-├── scripts/
-│   └── backup.sh
-│
 ├── docs/
 │   ├── architecture.md
 │   ├── backup-automation.md
@@ -90,7 +87,7 @@ aws-linux-server-administration/
 │
 ├── screenshots/
 │
-└── .gitignore
+
 ```
 
 ## Security Practices
@@ -121,4 +118,4 @@ Load Balancer, Auto Scaling, CloudFormation, MySQL and CloudWatch are not includ
 
 **Harshit Singh**
 
-GitHub: [Add Your GitHub Profile URL](https://github.com/)
+
